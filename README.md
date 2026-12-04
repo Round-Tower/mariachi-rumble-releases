@@ -1,9 +1,14 @@
 # Mariachi Rumble — releases
 
-Quest builds of **Mariachi Rumble**, a Día de Muertos brawler by [Round Tower](https://round-tower.ie):
-skeleton mariachis, instruments as weapons. Play the whole town before sunrise.
+Quest builds of **Mariachi Rumble**, a free Día de Muertos rhythm brawler by [Round Tower](https://round-tower.ie):
+skeleton mariachis, instruments as weapons, and a hit on the beat hits harder. Play the whole town
+before sunrise.
 
 **Get it on SideQuest:** https://sidequestvr.com/app/62612/mariachi-rumble
+
+**Also on phones and tablets:** [iPhone and iPad on the App Store](https://apps.apple.com/app/id6828958041)
+and [Android on Google Play](https://play.google.com/store/apps/details?id=ie.roundtower.mariachirumble.phone).
+The game's page is https://round-tower.ie/mariachi-rumble/.
 
 This repository holds release builds only. SideQuest downloads new versions from here. The game's
 source code is not public.
